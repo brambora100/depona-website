@@ -1,36 +1,40 @@
-# DE.PO.NA Praha
+### DE.PO.NA Prague
 
-Responzivní web pro pražskou firmu zabývající se kontejnerovou dopravou, odpady a prodejem kameniva. Návštěvník si může projít služby, porovnat ceny a otevřít dokumenty firmy.
+I developed a website for a waste management and transportation company from the Czech Republic, specifically from Prague.
 
-![Úvodní stránka DE.PO.NA na počítači](docs/1380.png)
+The objective was to provide an easily understandable website for customers who wish to know available services, the cost, and to be able to contact the company. Especially important for people viewing our website using mobile phones.
 
-**Školní a portfoliová ukázka** · HTML a CSS · Bez instalace a bez serveru
+![Website preview](docs/1380.png)
 
-## Jak si web prohlédnout
+### About the project
 
-Stáhněte a rozbalte celý projekt. Otevřete [index.html](index.html) v prohlížeči. Pro načtení původního písma a části fotografií je potřeba internet.
+The objective was to test my skills of front-end development, but also to learn by working with a company.
 
-[Zobrazit mobilní náhled](docs/390.png)
+The main challenge for me was organizing a lot of information on one page such as tables with prices, service descriptions, and official documents without overcrowding the website.
 
-## Kde co upravit
+I also worked on making the website responsive to smaller displays and improved the navigation.
 
-| Soubor | Obsah |
-| --- | --- |
-| [index.html](index.html) | Úvod, přehled nabídky a odkazy na další stránky |
-| [sluzby.html](sluzby.html) | Doprava, kontejnery a vozový park |
-| [o-nas.html](o-nas.html) | Informace o společnosti |
-| [cenik.html](cenik.html) | Ceník služeb a materiálů |
-| [rozhodnuti.html](rozhodnuti.html) | Dokumenty a rozhodnutí v PDF |
-| [kontakt.html](kontakt.html) | Kontaktní údaje a neaktivní ukázka formuláře |
-| [assets/css](assets/css) | Sdílené styly a samostatný soubor pro každou stránku |
-| [assets/images](assets/images) | Lokální fotografie nákladního auta |
+### Used technologies
 
-## Co se změnilo oproti původní verzi
+- HTML5
+- CSS3
+- Responsive websites using Flexbox and CSS Grid
 
-Původní Cloudflare Worker generoval stránky i obsluhoval poptávky. Tato verze odděluje obsah, styly, fotografie a dokumenty. Relativní odkazy fungují také v podadresáři GitHub Pages.
+### Pages
 
-Kontaktní pole jsou zakázaná. Stránka neobsahuje odesílací formulář, Turnstile ani kód pro posílání e-mailů. Odkazy na telefon, e-mail a externí stránky zůstaly aktivní. Ceny a dokumenty zachycují stav dodaných podkladů.
+- Homepage
+- Services
+- About us
+- Price list
+- Official documents
+- Contact us
 
-## Kontrola před změnou
+### Running locally
 
-V kořeni projektu spusťte `node --test`. Testy prověří místní odkazy a ověří, že demo neobsahuje aktivní formulář ani skripty.
+Clone this repository and open `index.html` in your web browser. No installation or setup is required.
+
+### Notes
+
+The contents of this repository include the static version of the website. The contact form and its functionality have been excluded from public version.
+
+The website contains Czech texts.
